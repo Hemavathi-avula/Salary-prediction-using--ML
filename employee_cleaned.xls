@@ -1,0 +1,12 @@
+EmployeeID,Name,Age,Gender,Department,Salary,Experience,City,JoinDate
+101,Anil,25.0,Male,IT,50000.0,2,Hyderabad,2021-06-15
+102,Sneha,29.0,Female,HR,45000.0,4,Bangalore,2020-08-10
+103,Ravi,36.0,Male,IT,60000.0,5,Hyderabad,2019-05-20
+104,Pooja,45.0,Female,Finance,85000.0,20,Chennai,2010-01-12
+105,Arun,35.0,Male,IT,40000.0,1,Hyderabad,2022-03-01
+106,Kiran,34.0,Male,HR,49000.0,10,Bangalore,2013-07-19
+107,Divya,28.0,Female,Marketing,48000.0,3,Bangalore,2021-11-25
+108,Manoj,52.0,Male,Finance,120000.0,28,Mumbai,2005-09-30
+109,Sita,35.0,Female,HR,30000.0,0,Bangalore,2023-01-05
+109,Sita,35.0,Female,HR,30000.0,0,Bangalore,2023-01-05
+110,Ajay,38.0,Male,IT,70000.0,12,Hyderabad,2011-04-18
